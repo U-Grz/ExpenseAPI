@@ -15,4 +15,4 @@ jobs:
           script: |
             cd /var/www/ExpenseAPI
             git pull origin main
-            sudo systemctl restart ContactsAPI
+            sudo systemctl restart ExpenseAPI
